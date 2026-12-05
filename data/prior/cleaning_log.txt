@@ -1,0 +1,22 @@
+Raw rows: 3304
+Exact duplicates removed: 16
+Demand corrected by served + turned away: 6
+Missing weather after dedup: 49
+Missing temperature after dedup: 32
+negative quantities: 0
+duplicate date meal: 0
+invalid weekday: 0
+served exceeds prepared: 0
+demand exceeds hostel count: 0
+demand balance: 0
+waste balance: 0
+shortage and waste: 0
+invalid binary flag: 0
+invalid meal type: 0
+incomplete dates: 0
+missing calendar dates: 0
+temperature outside broad physical range: 0
+Clean rows: 3288
+Remaining missing cells: 0
+Weather missing -> Unknown; temperature -> prior same-meal expanding median (28 C fallback).
+Units interpreted as meal counts, not kilograms. Synthetic provenance unverified; no real-world accuracy claim.

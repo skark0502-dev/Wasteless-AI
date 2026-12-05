@@ -1,0 +1,13 @@
+.block-container {max-width: 1280px; padding-top: 3.2rem; padding-bottom: 3rem;}
+[data-testid="stSidebar"] {border-right: 1px solid #d5e3d6;}
+[data-testid="stSidebar"] [data-testid="stRadio"] label {padding: 0.28rem 0;}
+h1, h2, h3 {color: #123C30; letter-spacing: -0.028em;}
+.wl-hero {background: #123C30; color: #eaf3e9; border-radius: 19px; padding: 25px 30px; margin-bottom: 9px;}
+.wl-hero h1 {color: white; font-size: clamp(1.72rem, 3vw, 2.45rem); line-height: 1.12; margin: 8px 0 4px; padding: 0;}
+.wl-hero p {color: #dcebdd; font-size: 0.98rem; margin: 8px 0 0;}
+.wl-brand {display: flex; align-items: center; gap: 10px; color: #123c30; font-size: 1.27rem; font-weight: 750; margin: 0 0 12px;}
+.wl-brand img {width: 38px; height: 38px; flex-shrink: 0;}
+[data-testid="stMetric"] {background-color: #fff; border: 1px solid #d8e5d8; border-radius: 13px; padding: 13px 15px;}
+[data-testid="stMetricValue"] {font-size: clamp(1.13rem, 2.1vw, 1.75rem); font-weight: 700; color:#123C30;}
+[data-testid="stMetricLabel"] {color:#43594c;}
+[data-testid="stPlotlyChart"] {border: 1px solid #d8e5d8; border-radius: 12px; background: #fff;}
